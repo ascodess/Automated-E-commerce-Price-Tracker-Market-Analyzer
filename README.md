@@ -1,0 +1,2 @@
+# Automated-E-commerce-Price-Tracker-Market-Analyzer
+An end-to-end Python data analysis portfolio project. It scrapes e-commerce product data using BeautifulSoup, cleans it with Pandas, and stores it in SQLite. Includes Exploratory Data Analysis (EDA) visualizations via Seaborn and an automated SMTP email alert system for price drops. Demonstrates full-stack data engineering and business analytics.
